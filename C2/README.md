@@ -25,10 +25,10 @@ Version 1.0 is the initial release and will be expanded with additional features
 ## Available Switches
     Switch      	Description
 
---help          	Display the help menu
---screenshot      	Capture a screenshot from the client
---information   	Retrieve system information from the client
---file          	Upload a file to the client
+--help          |	Display the help menu
+--screenshot    |  	Capture a screenshot from the client
+--information   |	Retrieve system information from the client
+--file          |	Upload a file to the client
 
 ----------
 
@@ -37,3 +37,4 @@ Version 1.0 is the initial release and will be expanded with additional features
 ## Language:
 
 Python 3
+
