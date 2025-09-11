@@ -1,7 +1,7 @@
-# Python Remote Command Agent (Version 1.0)
+# Python Remote Command Agent (Version 1.1)
 
 This project is a simple Python-based agent designed to receive and execute basic commands through a TCP connection.
-Version 1.0 is the initial release and will be expanded with additional features over time.
+Version 1.1 is the initial release and will be expanded with additional features over time.
 
 ----------
 ## Features
@@ -33,6 +33,6 @@ Version 1.0 is the initial release and will be expanded with additional features
 ----------
 
 ## Version:
-1.0
+1.1
 ## Language:
 Python 3
