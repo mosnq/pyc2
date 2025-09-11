@@ -27,7 +27,7 @@ def start_server(host, port):
     server.listen()
     type_text(f"{YELLOW}    This agent connects to the Command & Control server.\n")
     type_text(f"    Use '--help' on the C2 console to view available switches.{RESET}\n")
-    print(f"\n{'':>60}", end="") ; type_text(f"{RED}Version 1.0{RESET}\n")
+    print(f"\n{'':>60}", end="") ; type_text(f"{RED}Version 1.1{RESET}\n")
     type_text(f"{CYAN}[+] Listening on {GREEN}{host} : {port}{RESET}\n")
 
     return server
@@ -36,15 +36,7 @@ def hedler_client(client_socket, client_address):
     while True:
         command = input(f"{MAGENTA}C2 >> {RESET}")
         if command == "--help":
-            options = {
-            "--help": "Display this help menu",
-            "--screenshot": "Capture remote screen",
-            "--information": "Retrieve target OS info",
-            "--file": "Upload file to remote host",
-            }
-            print(f"\n{CYAN}Available Commands:{RESET}")
-            for opt, desc in options.items():
-                print(f"  {YELLOW}{opt:<20}{RESET} → {desc}")
+            help()
             continue   
 
         elif command == "--screenshot":
